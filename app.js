@@ -42,7 +42,7 @@ function render(){
  $("#studio-label").textContent=fa?"استودیوی مستقل":"Independent studio";
  $("#thread-label").textContent=fa?"معرفی بات":"CREW INTRODUCTION";
  $("#cta").textContent=$("#inspector-label").textContent=fa?"دربارهٔ این محیط":"ABOUT THIS PREVIEW";
- $("#brand-lockup").src=fa?"assets/real-labs-fa.svg":"assets/real-labs.svg";
+ $("#brand-lockup").src=fa?"assets/real-labs-fa.svg":"assets/real-labs.svg?v=34b07-v3";
  const jumps=d.querySelectorAll(".rail-jump");
  jumps[0].setAttribute("aria-label",fa?"کانال‌های معرفی":"Crew channels");
  jumps[1].setAttribute("aria-label",fa?"دربارهٔ این محیط":"About this preview");
