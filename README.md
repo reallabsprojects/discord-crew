@@ -14,7 +14,7 @@ Open `index.html` or serve this directory with
 `?lang=en&bot=query`. Optional browser narration uses a compatible local voice,
 if installed. GitHub Pages serves the root of the main branch directly.
 
-Brand and artwork: Amir Mirbagheri · Real Labs. Vazirmatn is provided under
+Official Real Labs identity: 34B / 07 V3. Brand and artwork: Amir Mirbagheri · Real Labs. Vazirmatn is provided under
 the SIL Open Font License included in `assets/OFL-Vazirmatn.txt`.
 
 QA: `node --check app.js`; optionally run `python3 tests/browser.py` with
