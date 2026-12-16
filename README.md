@@ -1,0 +1,21 @@
+# Real Labs Discord Crew
+
+A bilingual introduction to six Real Labs Discord tools. Choose a character to
+read its introduction, review what was tested, or try a simulated example.
+This is the website source only. The site does not connect to Discord or
+include bot executables, credentials, or invitations. Scout belongs to Signal;
+Patch is a webhook integration.
+
+معرفی تعاملی شش ابزار دیسکورد Real Labs، به فارسی و انگلیسی. نمونه‌های سایت
+شبیه‌سازی‌شده‌اند. این مخزن فقط سایت معرفی است و کد اجرایی بات‌ها را ندارد.
+
+Open `index.html` or serve this directory with
+`python3 -m http.server 8080 --bind 127.0.0.1`. Example deep link:
+`?lang=en&bot=query`. Optional browser narration uses a compatible local voice,
+if installed. GitHub Pages serves the root of the main branch directly.
+
+Brand and artwork: Amir Mirbagheri · Real Labs. Vazirmatn is provided under
+the SIL Open Font License included in `assets/OFL-Vazirmatn.txt`.
+
+QA: `node --check app.js`; optionally run `python3 tests/browser.py` with
+Playwright and Chromium (set `CHROME_BIN` to an installed browser).
