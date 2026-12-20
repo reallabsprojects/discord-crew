@@ -9,6 +9,10 @@ Patch is a webhook integration.
 معرفی تعاملی شش ابزار دیسکورد Real Labs، به فارسی و انگلیسی. نمونه‌های سایت
 شبیه‌سازی‌شده‌اند. این مخزن فقط سایت معرفی است و کد اجرایی بات‌ها را ندارد.
 
+For the separate bot source and setup guide, see the [0.3.2 public preview](https://github.com/reallabsprojects/discord-crew/releases/tag/bots-v0.3.2-preview.2) and use the package linked in the release notes. The automatic GitHub source archives are for this showcase. The preview does not guarantee live bot availability.
+
+بستهٔ جداگانهٔ سورس و راه‌اندازی بات‌ها در [پیش‌انتشار عمومی ۰٫۳٫۲](https://github.com/reallabsprojects/discord-crew/releases/tag/bots-v0.3.2-preview.2) و از لینک داخل توضیحات قابل دریافت است. آرشیو خودکار GitHub مربوط به سایت معرفی است؛ این بسته آنلاین‌بودن بات‌ها را تضمین نمی‌کند.
+
 Open `index.html` or serve this directory with
 `python3 -m http.server 8080 --bind 127.0.0.1`. Example deep link:
 `?lang=en&bot=query`. Optional browser narration uses a compatible local voice,
