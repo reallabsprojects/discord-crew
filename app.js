@@ -12,6 +12,26 @@ const strings={
 fa:["رفتن به معرفی بات‌ها","یک سرور.<br><em>شش دستیار.</em>","برای هر بخش سرور، یک نقش مشخص؛ از خوش‌آمدگویی و آمار تا خبر، صدا، انتشار و پاسخ خصوصی.","با تیم آشنا شو","۰۱ / انتخاب نقش","با کدوم دستیار شروع کنیم؟","هر دستیار به زبان خودش معرفی می‌شود. نمونه‌ها محلی و شبیه‌سازی‌شده‌اند.","نمونه، نه اتصال زنده","این سایت به دیسکورد وصل نمی‌شود. نمونه‌ها درخواست واقعی، پیام یا تغییری در سرور ایجاد نمی‌کنند.","متن همیشه در دسترس است","دکمهٔ شنیدن فقط در صورت وجود صدای محلی سازگار در خود مرورگر کار می‌کند.","طراح و سازنده: امیر میرباقری · Real Labs","بازگشت به بالا ↑","آنچه تأیید شده","آنچه هنوز آماده نیست","نمونهٔ محلی","نمونه را اجرا کن","شنیدن معرفی","توقف صدا","صدای محلی سازگار پیدا نشد؛ متن معرفی در همین صفحه است.","نمونهٔ شبیه‌سازی‌شده؛ ارتباطی با دیسکورد برقرار نمی‌شود.","نمایش دوبارهٔ نمونه","English"],
 en:["Skip to the crew","One server.<br><em>Six assistants.</em>","A clear role for every part of your server: onboarding, stats, news, audio, releases and private questions.","Meet the crew","01 / SELECT A ROLE","Who should we meet first?","Hear from each assistant in its own words. All examples are simulated locally.","Preview, not a live connection","This website does not connect to Discord. Demos do not make real requests, post messages or change a server.","The script is always available","Playback only works when your browser offers a compatible local voice.","Created and designed by Amir Mirbagheri · Real Labs","Back to top ↑","Verified so far","Not ready yet","Local demo","Run example","Read intro aloud","Stop audio","No compatible local voice was found. The written intro remains available.","Simulated example; no Discord connection.","Run example again","فارسی"]};
 let lang="fa",current=0,playing=false;
+// Match the CSS breakpoint: a vertical sidebar becomes a left-to-right 3-column grid.
+const compactTabs=matchMedia("(max-width: 600px)");
+const syncTabOrientation=()=>$("#tabs").setAttribute("aria-orientation",compactTabs.matches?"horizontal":"vertical");
+compactTabs.addEventListener("change",syncTabOrientation);
+syncTabOrientation();
+function moveTab(event,i){
+ const compact=compactTabs.matches, n=bots.length;
+ let target;
+ switch(event.key){
+  case "Home":target=0;break;
+  case "End":target=n-1;break;
+  case "ArrowUp":target=i-(compact?3:1);break;
+  case "ArrowDown":target=i+(compact?3:1);break;
+  case "ArrowLeft":if(!compact)return;target=i-1;break;
+  case "ArrowRight":if(!compact)return;target=i+1;break;
+  default:return;
+ }
+ event.preventDefault();
+ selectBot((target+n)%n,true);
+}
 const ids={0:"#skip",7:"#limit-title",8:"#limit-copy",9:"#voice-title",10:"#voice-copy",11:"#credit"};
 (function readURL(){const q=new URLSearchParams(location.search); if(q.get("lang")==="en")lang="en"; const i=bots.findIndex(b=>b[0].toLowerCase()===q.get("bot"));if(i>-1)current=i;})();
 function setURL(){try{const u=new URL(location.href);u.searchParams.set("lang",lang);u.searchParams.set("bot",bots[current][0].toLowerCase());history.replaceState(null,"",u);}catch{}}
@@ -48,7 +68,7 @@ function render(){
  jumps[1].setAttribute("aria-label",fa?"دربارهٔ این محیط":"About this preview");
  const l=$("#lang"); l.textContent=t[22];l.lang=fa?"en":"fa";l.setAttribute("aria-label",fa?"Switch to English":"نمایش به فارسی");
  const list=$("#tabs");list.replaceChildren();
- bots.forEach((v,i)=>{const a=mk("button","","chan"),img=mk("img");img.src="assets/"+v[0]+".svg";img.alt="";img.width=27;img.height=27;a.id="tab-"+i;a.type="button";a.setAttribute("role","tab");a.setAttribute("aria-controls","bot-panel");a.setAttribute("aria-selected",String(i===current));a.tabIndex=i===current?0:-1;a.setAttribute("aria-label",v[0]);const hash=mk("span","#","chan-hash");hash.setAttribute("aria-hidden","true");a.append(hash,img,mk("bdi",v[0]));a.onclick=()=>selectBot(i,true);a.onkeydown=e=>{let k=null;if(e.key==="Home")k=0;if(e.key==="End")k=bots.length-1;if(e.key==="ArrowLeft")k=(i+(fa?1:-1)+bots.length)%bots.length;if(e.key==="ArrowRight")k=(i+(fa?-1:1)+bots.length)%bots.length;if(k!==null){e.preventDefault();selectBot(k,true);}};list.append(a);});
+ bots.forEach((v,i)=>{const a=mk("button","","chan"),img=mk("img");img.src="assets/"+v[0]+".svg";img.alt="";img.width=27;img.height=27;a.id="tab-"+i;a.type="button";a.setAttribute("role","tab");a.setAttribute("aria-controls","bot-panel");a.setAttribute("aria-selected",String(i===current));a.tabIndex=i===current?0:-1;a.setAttribute("aria-label",v[0]);const hash=mk("span","#","chan-hash");hash.setAttribute("aria-hidden","true");a.append(hash,img,mk("bdi",v[0]));a.onclick=()=>selectBot(i,true);a.onkeydown=e=>moveTab(e,i);list.append(a);});
  const panel=$("#bot-panel");panel.replaceChildren();panel.setAttribute("aria-labelledby","tab-"+current);
  const bio=mk("div"), head=mk("div","","bothead"),portrait=mk("img","","portrait"), text=mk("div");
  portrait.src="assets/"+b[0]+".svg";portrait.alt="";portrait.width=75;portrait.height=75;

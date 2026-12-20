@@ -23,3 +23,14 @@ the SIL Open Font License included in `assets/OFL-Vazirmatn.txt`.
 
 QA: `node --check app.js`; optionally run `python3 tests/browser.py` with
 Playwright and Chromium (set `CHROME_BIN` to an installed browser).
+
+### Keyboard navigation
+
+Desktop sidebar: use Up/Down to switch bots. Compact three-column layout:
+use Left/Right for the previous/next bot, or Up/Down to switch rows.
+Home/End always select the first/last bot. These directions match the
+visible tab order in both languages.
+
+در نوار کناری دسکتاپ با کلیدهای بالا و پایین بات را عوض کنید. در چیدمان
+سه‌ستونهٔ موبایل، چپ و راست به بات قبل و بعد می‌روند و بالا و پایین ردیف را
+عوض می‌کنند. کلیدهای Home و End به اولین و آخرین بات می‌روند.
