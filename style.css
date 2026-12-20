@@ -18,4 +18,4 @@ html[dir=rtl] .thread,html[dir=rtl] .inspector,html[dir=rtl] .channel-content .e
 
 /* Persian only. Installed Kalameh preferred; no font redistributed. */
 @font-face{font-family:RLKalameh;src:local("Kalameh"),local("Kalameh Regular");font-display:swap}
-html[lang=fa] body{font-family:RLKalameh,Tahoma,Arial,sans-serif}
+html[lang=fa] body{font-family:RLKalameh,Vazirmatn,"Segoe UI",Tahoma,sans-serif}
