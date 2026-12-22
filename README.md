@@ -46,3 +46,5 @@ visible tab order in both languages.
 [Rights notice](NOTICE.md) · [Security information](SECURITY.md) · [Vazirmatn OFL 1.1](assets/OFL-Vazirmatn.txt). Original project code and artwork remain rights-reserved; no additional open-source grant is made. The bundled fonts retain their separate OFL terms. The public bot archive retains its original notice and checksum; do not mistake it for the running service.
 
 [حقوق اثر](NOTICE.md) · [اطلاعات امنیتی](SECURITY.md). مجوز جدید متن‌باز برای کد و آثار بصری اصیل صادر نشده است؛ مجوز مستقل فونت وزیرمتن پابرجاست. پیش‌انتشار بات‌ها از سرویس زنده جداست.
+
+[Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
