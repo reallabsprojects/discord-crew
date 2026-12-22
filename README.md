@@ -1,3 +1,9 @@
+![Real Labs Discord Crew — website showcase cover](assets/discord-crew-release-cover.png)
+
+[Live showcase / سایت معرفی](https://reallabsprojects.github.io/discord-crew/) · [Latest web preview / آخرین پیش‌نمایش وب](https://github.com/reallabsprojects/discord-crew/releases/tag/web-v0.1.1-preview.1) · [Web source ZIP](https://github.com/reallabsprojects/discord-crew/releases/download/web-v0.1.1-preview.1/Discord-Crew-Web-v0.1.1-preview.1-Source.zip) · [SHA256](https://github.com/reallabsprojects/discord-crew/releases/download/web-v0.1.1-preview.1/Discord-Crew-Web-v0.1.1-preview.1-SHA256SUMS.txt)
+
+> This web preview only changes the static showcase; it does not deploy or update Discord bots. / این پیش‌انتشار فقط سایت معرفی را به‌روزرسانی می‌کند، نه بات‌ها یا سرور دیسکورد.
+
 # Real Labs Discord Crew
 
 A bilingual introduction to six Real Labs Discord tools. Choose a character to
