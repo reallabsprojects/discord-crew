@@ -1,0 +1,1 @@
+Never commit tokens, live configuration, or SQLite. Rotate an exposed token in the Discord Developer Portal immediately. Share sanitized issue reports privately with the Real Labs operator. No Administrator permission.

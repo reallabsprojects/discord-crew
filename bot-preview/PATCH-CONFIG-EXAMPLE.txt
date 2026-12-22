@@ -1,0 +1,3 @@
+PATCH_GUILD_ID=
+PATCH_CHANNEL_ID=
+Both values are required only for an explicitly configured integration. The shipped CLI does not send. Keep these environment values private.

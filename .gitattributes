@@ -1,0 +1,2 @@
+# Preserve the archived public bot preview bytes, including line endings.
+bot-preview/** -text

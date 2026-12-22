@@ -1,0 +1,38 @@
+{
+  "guild_id": 0,
+  "language_roles": {
+    "FA": 0,
+    "EN": 0,
+    "RU": 0,
+    "TR": 0,
+    "AR": 0,
+    "ZH": 0,
+    "KO": 0,
+    "FR": 0,
+    "DE": 0
+  },
+  "welcome_channels": {
+    "FA": 0,
+    "EN": 0,
+    "RU": 0,
+    "TR": 0,
+    "AR": 0,
+    "ZH": 0,
+    "KO": 0,
+    "FR": 0,
+    "DE": 0
+  },
+  "rank_channel_ids": [],
+  "rank_roles": {
+    "5": 0,
+    "15": 0,
+    "30": 0
+  },
+  "news_channel_id": 0,
+  "feeds": [],
+  "allowed_feed_hosts": [],
+  "music_dir": "music",
+  "music_command_channel_id": 0,
+  "music_voice_channel_id": 0,
+  "server_stats_enabled": false
+}

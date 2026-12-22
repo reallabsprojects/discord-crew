@@ -8,16 +8,16 @@
 
 A bilingual introduction to six Real Labs Discord tools. Choose a character to
 read its introduction, review what was tested, or try a simulated example.
-This is the website source only. The site does not connect to Discord or
+The root website is a static showcase. The site does not connect to Discord or
 include bot executables, credentials, or invitations. Scout belongs to Signal;
 Patch is a webhook integration.
 
 معرفی تعاملی شش ابزار دیسکورد Real Labs، به فارسی و انگلیسی. نمونه‌های سایت
-شبیه‌سازی‌شده‌اند. این مخزن فقط سایت معرفی است و کد اجرایی بات‌ها را ندارد.
+شبیه‌سازی‌شده‌اند. وب‌سایت اصلی به دیسکورد وصل نمی‌شود؛ سورس عمومی قدیمی بات‌ها در پوشهٔ جداگانهٔ زیر نگهداری شده است.
 
-For the separate bot source and setup guide, see the [0.3.2 public preview](https://github.com/reallabsprojects/discord-crew/releases/tag/bots-v0.3.2-preview.2) and use the package linked in the release notes. The automatic GitHub source archives are for this showcase. The preview does not guarantee live bot availability.
+For the separate bot source and setup guide, see the [0.3.2 public preview](https://github.com/reallabsprojects/discord-crew/releases/tag/bots-v0.3.2-preview.2) and use the package linked in the release notes. The release-tag automatic GitHub source archives are for this showcase. The main branch also contains the exact previously public archived files in [bot-preview/](bot-preview/IMPORT-PROVENANCE.md), separate from the website. The preview does not guarantee live bot availability.
 
-بستهٔ جداگانهٔ سورس و راه‌اندازی بات‌ها در [پیش‌انتشار عمومی ۰٫۳٫۲](https://github.com/reallabsprojects/discord-crew/releases/tag/bots-v0.3.2-preview.2) و از لینک داخل توضیحات قابل دریافت است. آرشیو خودکار GitHub مربوط به سایت معرفی است؛ این بسته آنلاین‌بودن بات‌ها را تضمین نمی‌کند.
+بستهٔ جداگانهٔ سورس و راه‌اندازی بات‌ها در [پیش‌انتشار عمومی ۰٫۳٫۲](https://github.com/reallabsprojects/discord-crew/releases/tag/bots-v0.3.2-preview.2) و از لینک داخل توضیحات قابل دریافت است. آرشیو خودکار تگ انتشار مربوط به سایت معرفی است؛ شاخهٔ اصلی نیز نسخهٔ عمومی قدیمی را به‌صورت جدا در [bot-preview/](bot-preview/IMPORT-PROVENANCE.md) نگه می‌دارد. این بسته آنلاین‌بودن بات‌ها را تضمین نمی‌کند.
 
 Open `index.html` or serve this directory with
 `python3 -m http.server 8080 --bind 127.0.0.1`. Example deep link:
@@ -40,3 +40,9 @@ visible tab order in both languages.
 در نوار کناری دسکتاپ با کلیدهای بالا و پایین بات را عوض کنید. در چیدمان
 سه‌ستونهٔ موبایل، چپ و راست به بات قبل و بعد می‌روند و بالا و پایین ردیف را
 عوض می‌کنند. کلیدهای Home و End به اولین و آخرین بات می‌روند.
+
+## Rights and security | حقوق اثر و امنیت
+
+[Rights notice](NOTICE.md) · [Security information](SECURITY.md) · [Vazirmatn OFL 1.1](assets/OFL-Vazirmatn.txt). Original project code and artwork remain rights-reserved; no additional open-source grant is made. The bundled fonts retain their separate OFL terms. The public bot archive retains its original notice and checksum; do not mistake it for the running service.
+
+[حقوق اثر](NOTICE.md) · [اطلاعات امنیتی](SECURITY.md). مجوز جدید متن‌باز برای کد و آثار بصری اصیل صادر نشده است؛ مجوز مستقل فونت وزیرمتن پابرجاست. پیش‌انتشار بات‌ها از سرویس زنده جداست.
