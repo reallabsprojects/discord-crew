@@ -1,0 +1,9 @@
+# Contributing / مشارکت در بهبود
+
+The root site is an interactive local showcase. `bot-preview/` preserves the previously public historical archive; it is not the live deployment. Avoid changing those reproduced archive bytes; document proposed runtime changes separately.
+
+Starter tasks: report a broken public link, improve Persian/English wording or keyboard navigation, add alternative text, or document a reproducible local demo issue. Run `node --check app.js`; browser tests are in `tests/browser.py` and need a locally installed browser/Playwright.
+
+Use only synthetic examples; never share bot tokens, webhooks, subscription URLs, private config, raw logs, real messages or user/server data. Do not execute live Discord actions or use production credentials. Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md). Original code/artwork remain rights-reserved and Vazirmatn fonts retain their separate OFL; see [NOTICE.md](NOTICE.md). No new license or contribution agreement is imposed here.
+
+فارسی: سایت دموی محلی است و پوشهٔ بات‌ها فقط آرشیو عمومی قدیمی را نگهداری می‌کند. برای شروع متن، لینک، دسترس‌پذیری یا تست دموی محلی را بهبود دهید. دادهٔ واقعی سرور، پیام‌ها، توکن، کلید و تنظیمات خصوصی را ارسال نکنید و بات زنده را تغییر ندهید. گزارش امنیتی را خصوصی بفرستید.
