@@ -7,3 +7,8 @@ Starter tasks: report a broken public link, improve Persian/English wording or k
 Use only synthetic examples; never share bot tokens, webhooks, subscription URLs, private config, raw logs, real messages or user/server data. Do not execute live Discord actions or use production credentials. Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md). Original code/artwork remain rights-reserved and Vazirmatn fonts retain their separate OFL; see [NOTICE.md](NOTICE.md). No new license or contribution agreement is imposed here.
 
 فارسی: سایت دموی محلی است و پوشهٔ بات‌ها فقط آرشیو عمومی قدیمی را نگهداری می‌کند. برای شروع متن، لینک، دسترس‌پذیری یا تست دموی محلی را بهبود دهید. دادهٔ واقعی سرور، پیام‌ها، توکن، کلید و تنظیمات خصوصی را ارسال نکنید و بات زنده را تغییر ندهید. گزارش امنیتی را خصوصی بفرستید.
+
+## Review handoff / تحویل برای بازبینی
+Use the existing [PR template](.github/PULL_REQUEST_TEMPLATE.md). Include the affected version or page, an exact diff, safe reproduction with synthetic data, checks actually run and known limitations. For the smallest change, use a clearly scoped commit (for example, docs: clarify preview scope); do not bundle a release, rights change or runtime action with a documentation proposal. See the [support guide](docs/preview-support.md) and [release checklist](RELEASE_CHECKLIST.md).
+
+از قالب موجود PR استفاده کنید؛ نسخه یا صفحه، تغییر دقیق، مراحل بازتولید با دادهٔ مصنوعی، نتیجهٔ واقعی آزمون و محدودیت‌ها را بنویسید. تغییر مستندات را با انتشار، تغییر حقوق یا اجرای سرویس ترکیب نکنید.

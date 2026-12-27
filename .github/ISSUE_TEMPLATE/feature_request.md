@@ -19,3 +19,7 @@ What should be easier? Describe the proposed behaviour and how to review it usin
 - [ ] This request is not a request to change live Discord settings or activate 24/7 service. / پیشنهاد به‌معنی درخواست تغییر سرور زنده یا فعال‌سازی شبانه‌روزی نیست.
 
 For security vulnerabilities, use a private channel described in [SECURITY.md](https://github.com/reallabsprojects/discord-crew/blob/main/SECURITY.md). / گزارش امنیتی خصوصی.
+
+## Alternatives and acceptance / جایگزین‌ها و پذیرش
+
+What alternatives did you consider? What observable result would satisfy the request, and what is outside its scope? / چه گزینه‌های دیگری بررسی شدند؟ معیار نتیجهٔ قابل‌مشاهده و موارد خارج از محدوده چیست؟

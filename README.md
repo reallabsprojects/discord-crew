@@ -48,3 +48,5 @@ visible tab order in both languages.
 [حقوق اثر](NOTICE.md) · [اطلاعات امنیتی](SECURITY.md). مجوز جدید متن‌باز برای کد و آثار بصری اصیل صادر نشده است؛ مجوز مستقل فونت وزیرمتن پابرجاست. پیش‌انتشار بات‌ها از سرویس زنده جداست.
 
 [Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
+
+[Preview troubleshooting and recovery / راهنمای رفع مشکل و بازگردانی](docs/preview-support.md) · [Contribution guide / راهنمای مشارکت](CONTRIBUTING.md) · [Security reporting / گزارش امنیتی](SECURITY.md).
