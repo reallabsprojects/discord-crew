@@ -12,3 +12,7 @@ Use only synthetic examples; never share bot tokens, webhooks, subscription URLs
 Use the existing [PR template](.github/PULL_REQUEST_TEMPLATE.md). Include the affected version or page, an exact diff, safe reproduction with synthetic data, checks actually run and known limitations. For the smallest change, use a clearly scoped commit (for example, docs: clarify preview scope); do not bundle a release, rights change or runtime action with a documentation proposal. See the [support guide](docs/preview-support.md) and [release checklist](RELEASE_CHECKLIST.md).
 
 از قالب موجود PR استفاده کنید؛ نسخه یا صفحه، تغییر دقیق، مراحل بازتولید با دادهٔ مصنوعی، نتیجهٔ واقعی آزمون و محدودیت‌ها را بنویسید. تغییر مستندات را با انتشار، تغییر حقوق یا اجرای سرویس ترکیب نکنید.
+
+## Reproducible feedback
+
+Before opening a report, search existing issues and identify the exact release, operating system or host, expected behavior and actual result. Prefer a disposable example and synthetic or otherwise authorized data. Remove secrets, personal paths and identifying details. Preserve the project's license and notices; public availability alone does not grant rights to third-party materials or proprietary source. Check the [release-readiness checklist](RELEASE_CHECKLIST.md) and follow [security reporting instructions](SECURITY.md) for vulnerabilities.
